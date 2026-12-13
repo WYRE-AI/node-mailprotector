@@ -2,7 +2,7 @@
 
 Node.js client library for the [Mailprotector](https://api.mailprotector.com/) API (CloudFilter, Bracket, SafeSend, XtraMail).
 
-- Zero runtime dependencies — built on native `fetch` (Node 20+).
+- Zero runtime dependencies — built on native `fetch` (Node 22+).
 - Dual ESM + CJS build with full TypeScript types.
 - Token-bucket rate limiting (25 requests / 5 s by default — Mailprotector publishes no limits).
 - Automatic retries with exponential backoff for network errors/timeouts, 429, and 5xx (Retry-After honored).
